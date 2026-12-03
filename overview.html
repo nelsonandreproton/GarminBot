@@ -84,6 +84,8 @@
     </div>
   </header>
 
+  <div class="card" style="border-left:3px solid var(--accent);margin-bottom:24px"><strong>Not deployed since 2026-12-03.</strong> The Hetzner server was deleted. The bot now runs as a Grok (xAI) personal-trainer bot that connects to Garmin and FatSecret. This page describes the code in this repo.</div>
+
   <section>
     <h2>1. What this project does</h2>
     <div class="grid-2">
@@ -185,7 +187,7 @@
         <div class="label">Transport</div><div class="val">Streamable HTTP (remote) · stdio (local)</div>
         <div class="label">Auth</div><div class="val">Authorization: Bearer (GARMIN_MCP_TOKEN)</div>
         <div class="label">Tools</div><div class="val">daily_metrics · metrics_range · weekly/monthly_stats · weight_trend · nutrition · nutrition_trend · training_load · activities · goals · deficit</div>
-        <div class="label">Deploy</div><div class="val">garminbot-mcp container (bridge net, DB :ro)</div>
+        <div class="label">Deploy</div><div class="val">garminbot-mcp container (bridge net, DB :ro); disabled 2026-12-03</div>
       </div>
     </div>
   </section>
@@ -284,7 +286,7 @@
         <span class="label">Server status</span><span class="val">/server_status and /container_disk read hetzner-monitor snapshots via HETZNERCHECK_STATUS_DIR</span>
         <span class="label">Volumes</span><span class="val">./data (SQLite), ./logs (rotating), ~/Obsidian (vault)</span>
         <span class="label">Restart</span><span class="val">unless-stopped</span>
-        <span class="label">Deployed on</span><span class="val">Hetzner VPS via homeserver orchestrator</span>
+        <span class="label">Deployed on</span><span class="val">Not deployed (Hetzner server deleted 2026-12-03; moved to a Grok bot)</span>
       </div>
     </div>
   </section>
